@@ -1,0 +1,1190 @@
+[
+    {
+        "week":  "第 1 週 手語入門",
+        "weekNum":  1,
+        "word":  "聾人",
+        "gif":  "assets/gifs/w01_deaf.gif"
+    },
+    {
+        "week":  "第 1 週 手語入門",
+        "weekNum":  1,
+        "word":  "聽人",
+        "gif":  "assets/gifs/w01_hearing_person.gif"
+    },
+    {
+        "week":  "第 1 週 手語入門",
+        "weekNum":  1,
+        "word":  "難",
+        "gif":  "assets/gifs/w01_difficult.gif"
+    },
+    {
+        "week":  "第 1 週 手語入門",
+        "weekNum":  1,
+        "word":  "遇到",
+        "gif":  "assets/gifs/w01_encounter.gif"
+    },
+    {
+        "week":  "第 1 週 手語入門",
+        "weekNum":  1,
+        "word":  "遇見",
+        "gif":  "assets/gifs/w01_meet.gif"
+    },
+    {
+        "week":  "第 2 週 生肖、家族與數字",
+        "weekNum":  2,
+        "word":  "雞",
+        "gif":  "assets/gifs/w02_chicken.gif"
+    },
+    {
+        "week":  "第 2 週 生肖、家族與數字",
+        "weekNum":  2,
+        "word":  "住",
+        "gif":  "assets/gifs/w02_live.gif"
+    },
+    {
+        "week":  "第 2 週 生肖、家族與數字",
+        "weekNum":  2,
+        "word":  "不一樣",
+        "gif":  "assets/gifs/w02_different.gif"
+    },
+    {
+        "week":  "第 2 週 生肖、家族與數字",
+        "weekNum":  2,
+        "word":  "爸爸",
+        "gif":  "assets/gifs/w02_father.gif"
+    },
+    {
+        "week":  "第 2 週 生肖、家族與數字",
+        "weekNum":  2,
+        "word":  "媽媽",
+        "gif":  "assets/gifs/w02_mother.gif"
+    },
+    {
+        "week":  "第 2 週 生肖、家族與數字",
+        "weekNum":  2,
+        "word":  "哥哥",
+        "gif":  "assets/gifs/w02_older_brother.gif"
+    },
+    {
+        "week":  "第 2 週 生肖、家族與數字",
+        "weekNum":  2,
+        "word":  "弟弟",
+        "gif":  "assets/gifs/w02_younger_brother.gif"
+    },
+    {
+        "week":  "第 2 週 生肖、家族與數字",
+        "weekNum":  2,
+        "word":  "姊姊",
+        "gif":  "assets/gifs/w02_older_sister.gif"
+    },
+    {
+        "week":  "第 2 週 生肖、家族與數字",
+        "weekNum":  2,
+        "word":  "妹妹",
+        "gif":  "assets/gifs/w02_younger_sister.gif"
+    },
+    {
+        "week":  "第 2 週 生肖、家族與數字",
+        "weekNum":  2,
+        "word":  "爺爺",
+        "gif":  "assets/gifs/w02_grandfather.gif"
+    },
+    {
+        "week":  "第 2 週 生肖、家族與數字",
+        "weekNum":  2,
+        "word":  "奶奶",
+        "gif":  "assets/gifs/w02_grandmother.gif"
+    },
+    {
+        "week":  "第 3 週 問候與打招呼",
+        "weekNum":  3,
+        "word":  "你",
+        "gif":  "assets/gifs/w03_you.gif"
+    },
+    {
+        "week":  "第 3 週 問候與打招呼",
+        "weekNum":  3,
+        "word":  "好",
+        "gif":  "assets/gifs/w03_good.gif"
+    },
+    {
+        "week":  "第 3 週 問候與打招呼",
+        "weekNum":  3,
+        "word":  "高興",
+        "gif":  "assets/gifs/w03_happy.gif"
+    },
+    {
+        "week":  "第 3 週 問候與打招呼",
+        "weekNum":  3,
+        "word":  "是",
+        "gif":  "assets/gifs/w03_be.gif"
+    },
+    {
+        "week":  "第 3 週 問候與打招呼",
+        "weekNum":  3,
+        "word":  "不是",
+        "gif":  "assets/gifs/w03_not_be.gif"
+    },
+    {
+        "week":  "第 3 週 問候與打招呼",
+        "weekNum":  3,
+        "word":  "一樣",
+        "gif":  "assets/gifs/w03_same.gif"
+    },
+    {
+        "week":  "第 3 週 問候與打招呼",
+        "weekNum":  3,
+        "word":  "學生",
+        "gif":  "assets/gifs/w03_student.gif"
+    },
+    {
+        "week":  "第 3 週 問候與打招呼",
+        "weekNum":  3,
+        "word":  "你們",
+        "gif":  "assets/gifs/w03_you_plural.gif"
+    },
+    {
+        "week":  "第 3 週 問候與打招呼",
+        "weekNum":  3,
+        "word":  "他們",
+        "gif":  "assets/gifs/w03_they.gif"
+    },
+    {
+        "week":  "第 3 週 問候與打招呼",
+        "weekNum":  3,
+        "word":  "我們",
+        "gif":  "assets/gifs/w03_we.gif"
+    },
+    {
+        "week":  "第 3 週 問候與打招呼",
+        "weekNum":  3,
+        "word":  "我們倆",
+        "gif":  "assets/gifs/w03_two_of_us.gif"
+    },
+    {
+        "week":  "第 3 週 問候與打招呼",
+        "weekNum":  3,
+        "word":  "他們倆",
+        "gif":  "assets/gifs/w03_two_of_them.gif"
+    },
+    {
+        "week":  "第 3 週 問候與打招呼",
+        "weekNum":  3,
+        "word":  "你們倆",
+        "gif":  "assets/gifs/w03_two_of_you.gif"
+    },
+    {
+        "week":  "第 3 週 問候與打招呼",
+        "weekNum":  3,
+        "word":  "還好",
+        "gif":  "assets/gifs/w03_not_bad.gif"
+    },
+    {
+        "week":  "第 4 週 教師節與手機號碼",
+        "weekNum":  4,
+        "word":  "謝謝",
+        "gif":  "assets/gifs/w04_thank.gif"
+    },
+    {
+        "week":  "第 4 週 教師節與手機號碼",
+        "weekNum":  4,
+        "word":  "學校",
+        "gif":  "assets/gifs/w04_school.gif"
+    },
+    {
+        "week":  "第 4 週 教師節與手機號碼",
+        "weekNum":  4,
+        "word":  "卡片",
+        "gif":  "assets/gifs/w04_card.gif"
+    },
+    {
+        "week":  "第 4 週 教師節與手機號碼",
+        "weekNum":  4,
+        "word":  "上課",
+        "gif":  "assets/gifs/w04_attend_class.gif"
+    },
+    {
+        "week":  "第 4 週 教師節與手機號碼",
+        "weekNum":  4,
+        "word":  "辛苦",
+        "gif":  "assets/gifs/w04_tiring.gif"
+    },
+    {
+        "week":  "第 4 週 教師節與手機號碼",
+        "weekNum":  4,
+        "word":  "手機",
+        "gif":  "assets/gifs/w04_mobile_phone.gif"
+    },
+    {
+        "week":  "第 4 週 教師節與手機號碼",
+        "weekNum":  4,
+        "word":  "電話",
+        "gif":  "assets/gifs/w04_telephone.gif"
+    },
+    {
+        "week":  "第 4 週 教師節與手機號碼",
+        "weekNum":  4,
+        "word":  "號碼",
+        "gif":  "assets/gifs/w04_number.gif"
+    },
+    {
+        "week":  "第 4 週 教師節與手機號碼",
+        "weekNum":  4,
+        "word":  "多少",
+        "gif":  "assets/gifs/w04_how_many.gif"
+    },
+    {
+        "week":  "第 4 週 教師節與手機號碼",
+        "weekNum":  4,
+        "word":  "貴",
+        "gif":  "assets/gifs/w04_expensive.gif"
+    },
+    {
+        "week":  "第 4 週 教師節與手機號碼",
+        "weekNum":  4,
+        "word":  "便宜",
+        "gif":  "assets/gifs/w04_cheap.gif"
+    },
+    {
+        "week":  "第 4 週 教師節與手機號碼",
+        "weekNum":  4,
+        "word":  "買_A",
+        "gif":  "assets/gifs/w04_buy_a.gif"
+    },
+    {
+        "week":  "第 4 週 教師節與手機號碼",
+        "weekNum":  4,
+        "word":  "買_B",
+        "gif":  "assets/gifs/w04_buy_b.gif"
+    },
+    {
+        "week":  "第 4 週 教師節與手機號碼",
+        "weekNum":  4,
+        "word":  "賣",
+        "gif":  "assets/gifs/w04_sell.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "一月",
+        "gif":  "assets/gifs/w06_january.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "二月",
+        "gif":  "assets/gifs/w06_february.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "三月",
+        "gif":  "assets/gifs/w06_march.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "四月",
+        "gif":  "assets/gifs/w06_april.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "五月",
+        "gif":  "assets/gifs/w06_may.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "六月",
+        "gif":  "assets/gifs/w06_june.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "七月",
+        "gif":  "assets/gifs/w06_july.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "八月",
+        "gif":  "assets/gifs/w06_august.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "九月",
+        "gif":  "assets/gifs/w06_september.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "十月",
+        "gif":  "assets/gifs/w06_october.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "十一月",
+        "gif":  "assets/gifs/w06_november.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "十二月",
+        "gif":  "assets/gifs/w06_december.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "星期一",
+        "gif":  "assets/gifs/w06_monday.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "星期二",
+        "gif":  "assets/gifs/w06_tuesday.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "星期三",
+        "gif":  "assets/gifs/w06_wednesday.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "星期四",
+        "gif":  "assets/gifs/w06_thursday.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "星期五",
+        "gif":  "assets/gifs/w06_friday.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "星期六",
+        "gif":  "assets/gifs/w06_saturday.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "星期日",
+        "gif":  "assets/gifs/w06_sunday.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "幾月幾日",
+        "gif":  "assets/gifs/w06_what_date.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "蛋糕",
+        "gif":  "assets/gifs/w06_cake.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "煙火",
+        "gif":  "assets/gifs/w06_fireworks.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "幾點",
+        "gif":  "assets/gifs/w06_what_time.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "最近",
+        "gif":  "assets/gifs/w06_recent.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "作業",
+        "gif":  "assets/gifs/w06_homework.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "討論",
+        "gif":  "assets/gifs/w06_discuss.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "圖書館",
+        "gif":  "assets/gifs/w06_library.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "遲到",
+        "gif":  "assets/gifs/w06_arrive_late.gif"
+    },
+    {
+        "week":  "第 6 週 生日、星期與時間",
+        "weekNum":  6,
+        "word":  "沒問題",
+        "gif":  "assets/gifs/w06_no_problem.gif"
+    },
+    {
+        "week":  "第 7 週 自我介紹",
+        "weekNum":  7,
+        "word":  "名字_A",
+        "gif":  "assets/gifs/w07_name_a.gif"
+    },
+    {
+        "week":  "第 7 週 自我介紹",
+        "weekNum":  7,
+        "word":  "名字_B",
+        "gif":  "assets/gifs/w07_name_b.gif"
+    },
+    {
+        "week":  "第 7 週 自我介紹",
+        "weekNum":  7,
+        "word":  "姓氏",
+        "gif":  "assets/gifs/w07_last_name.gif"
+    },
+    {
+        "week":  "第 7 週 自我介紹",
+        "weekNum":  7,
+        "word":  "什麼",
+        "gif":  "assets/gifs/w07_what.gif"
+    },
+    {
+        "week":  "第 7 週 自我介紹",
+        "weekNum":  7,
+        "word":  "以前",
+        "gif":  "assets/gifs/w07_past.gif"
+    },
+    {
+        "week":  "第 7 週 自我介紹",
+        "weekNum":  7,
+        "word":  "現在",
+        "gif":  "assets/gifs/w07_now.gif"
+    },
+    {
+        "week":  "第 7 週 自我介紹",
+        "weekNum":  7,
+        "word":  "出生",
+        "gif":  "assets/gifs/w07_birth.gif"
+    },
+    {
+        "week":  "第 7 週 自我介紹",
+        "weekNum":  7,
+        "word":  "家_A",
+        "gif":  "assets/gifs/w07_house_a.gif"
+    },
+    {
+        "week":  "第 7 週 自我介紹",
+        "weekNum":  7,
+        "word":  "家_B",
+        "gif":  "assets/gifs/w07_house_b.gif"
+    },
+    {
+        "week":  "第 7 週 自我介紹",
+        "weekNum":  7,
+        "word":  "哪裡",
+        "gif":  "assets/gifs/w07_where.gif"
+    },
+    {
+        "week":  "第 7 週 自我介紹",
+        "weekNum":  7,
+        "word":  "誰",
+        "gif":  "assets/gifs/w07_who.gif"
+    },
+    {
+        "week":  "第 7 週 自我介紹",
+        "weekNum":  7,
+        "word":  "手語名",
+        "gif":  "assets/gifs/w07_namesign.gif"
+    },
+    {
+        "week":  "第 7 週 自我介紹",
+        "weekNum":  7,
+        "word":  "畢業",
+        "gif":  "assets/gifs/w07_graduate.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "高_A",
+        "gif":  "assets/gifs/w08_tall_a.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "高_B",
+        "gif":  "assets/gifs/w08_tall_b.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "矮_A",
+        "gif":  "assets/gifs/w08_short_a.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "矮_B",
+        "gif":  "assets/gifs/w08_short_b.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "胖_A",
+        "gif":  "assets/gifs/w08_fat_a.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "胖_B",
+        "gif":  "assets/gifs/w08_fat_b.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "瘦_A",
+        "gif":  "assets/gifs/w08_thin_a.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "捲髮",
+        "gif":  "assets/gifs/w08_curly_hair.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "戴眼鏡",
+        "gif":  "assets/gifs/w08_wear_glasses.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "唱歌",
+        "gif":  "assets/gifs/w08_sing.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "跳舞（北）",
+        "gif":  "assets/gifs/w08_dance_n.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "跳舞（南）",
+        "gif":  "assets/gifs/w08_dance_s.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "消遣／休閒",
+        "gif":  "assets/gifs/w08_leisure.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "個性",
+        "gif":  "assets/gifs/w08_personality.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "幽默",
+        "gif":  "assets/gifs/w08_humorous.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "活潑",
+        "gif":  "assets/gifs/w08_lively.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "安靜",
+        "gif":  "assets/gifs/w08_quiet.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "聰明",
+        "gif":  "assets/gifs/w08_smart.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "老實",
+        "gif":  "assets/gifs/w08_honest.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "有禮貌",
+        "gif":  "assets/gifs/w08_polite.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "朋友",
+        "gif":  "assets/gifs/w08_friend.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "英文",
+        "gif":  "assets/gifs/w08_english.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "家人",
+        "gif":  "assets/gifs/w08_family_member.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "都／全部",
+        "gif":  "assets/gifs/w08_all.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "小孩",
+        "gif":  "assets/gifs/w08_child.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "結婚",
+        "gif":  "assets/gifs/w08_marry.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "男",
+        "gif":  "assets/gifs/w08_male.gif"
+    },
+    {
+        "week":  "第 8 週 人物特徵與家人",
+        "weekNum":  8,
+        "word":  "女",
+        "gif":  "assets/gifs/w08_female.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "放學",
+        "gif":  "assets/gifs/w09_dismiss_class.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "蚵仔煎",
+        "gif":  "assets/gifs/w09_oyster_omelet.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "牛排",
+        "gif":  "assets/gifs/w09_steak.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "覺得",
+        "gif":  "assets/gifs/w09_feel.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "普通",
+        "gif":  "assets/gifs/w09_ordinary.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "肉",
+        "gif":  "assets/gifs/w09_meat.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "硬",
+        "gif":  "assets/gifs/w09_hard.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "咬（咀嚼）",
+        "gif":  "assets/gifs/w09_bite.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "渴",
+        "gif":  "assets/gifs/w09_thirsty.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "冰",
+        "gif":  "assets/gifs/w09_ice.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "溫",
+        "gif":  "assets/gifs/w09_warm.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "熱",
+        "gif":  "assets/gifs/w09_hot.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "小",
+        "gif":  "assets/gifs/w09_small.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "甜_A",
+        "gif":  "assets/gifs/w09_sweet_a.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "甜_B",
+        "gif":  "assets/gifs/w09_sweet_b.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "一半",
+        "gif":  "assets/gifs/w09_half.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "棒",
+        "gif":  "assets/gifs/w09_excellent.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "差（爛）",
+        "gif":  "assets/gifs/w09_bad.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "程度",
+        "gif":  "assets/gifs/w09_degree.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "增多",
+        "gif":  "assets/gifs/w09_increase.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "減少",
+        "gif":  "assets/gifs/w09_decrease.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "少量",
+        "gif":  "assets/gifs/w09_few.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "多",
+        "gif":  "assets/gifs/w09_many.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "加",
+        "gif":  "assets/gifs/w09_add.gif"
+    },
+    {
+        "week":  "第 9 週 到夜市吃宵夜",
+        "weekNum":  9,
+        "word":  "減",
+        "gif":  "assets/gifs/w09_subtract.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "上星期",
+        "gif":  "assets/gifs/w12_last_week.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "下星期",
+        "gif":  "assets/gifs/w12_next_week.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "教室",
+        "gif":  "assets/gifs/w12_classroom.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "分手",
+        "gif":  "assets/gifs/w12_break_up.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "牽手",
+        "gif":  "assets/gifs/w12_hand_in_hand.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "聽說_A",
+        "gif":  "assets/gifs/w12_hear_of_a.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "聽說_B",
+        "gif":  "assets/gifs/w12_hear_of_b.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "班級_A",
+        "gif":  "assets/gifs/w12_class_a.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "班級_B",
+        "gif":  "assets/gifs/w12_class_b.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "擁抱",
+        "gif":  "assets/gifs/w12_embrace.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "對",
+        "gif":  "assets/gifs/w12_correct.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "錯",
+        "gif":  "assets/gifs/w12_wrong.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "真",
+        "gif":  "assets/gifs/w12_true.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "假",
+        "gif":  "assets/gifs/w12_false.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "追",
+        "gif":  "assets/gifs/w12_chase.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "接吻",
+        "gif":  "assets/gifs/w12_kiss.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "因為",
+        "gif":  "assets/gifs/w12_because.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "驚訝_A",
+        "gif":  "assets/gifs/w12_surprised_a.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "驚訝_B",
+        "gif":  "assets/gifs/w12_surprised_b.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "帥",
+        "gif":  "assets/gifs/w12_handsome.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "美（北）",
+        "gif":  "assets/gifs/w12_beautiful_n.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "美（南）",
+        "gif":  "assets/gifs/w12_beautiful_s.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "常常",
+        "gif":  "assets/gifs/w12_often.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "偶爾",
+        "gif":  "assets/gifs/w12_occasionally.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "嫉妒",
+        "gif":  "assets/gifs/w12_jealous.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "應該",
+        "gif":  "assets/gifs/w12_should.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "離婚",
+        "gif":  "assets/gifs/w12_divorce.gif"
+    },
+    {
+        "week":  "第 12 週 兩性交往篇 1",
+        "weekNum":  12,
+        "word":  "玫瑰花",
+        "gif":  "assets/gifs/w12_rose.gif"
+    },
+    {
+        "week":  "第 13 週 兩性交往篇 2",
+        "weekNum":  13,
+        "word":  "答應",
+        "gif":  "assets/gifs/w13_agree.gif"
+    },
+    {
+        "week":  "第 13 週 兩性交往篇 2",
+        "weekNum":  13,
+        "word":  "算了",
+        "gif":  "assets/gifs/w13_never_mind.gif"
+    },
+    {
+        "week":  "第 13 週 兩性交往篇 2",
+        "weekNum":  13,
+        "word":  "幾天",
+        "gif":  "assets/gifs/w13_a_few_days.gif"
+    },
+    {
+        "week":  "第 13 週 兩性交往篇 2",
+        "weekNum":  13,
+        "word":  "喜歡（北）",
+        "gif":  "assets/gifs/w13_like_n.gif"
+    },
+    {
+        "week":  "第 13 週 兩性交往篇 2",
+        "weekNum":  13,
+        "word":  "喜歡（南）",
+        "gif":  "assets/gifs/w13_like_s.gif"
+    },
+    {
+        "week":  "第 13 週 兩性交往篇 2",
+        "weekNum":  13,
+        "word":  "沒關係_A",
+        "gif":  "assets/gifs/w13_does_not_matter_a.gif"
+    },
+    {
+        "week":  "第 13 週 兩性交往篇 2",
+        "weekNum":  13,
+        "word":  "沒關係_B",
+        "gif":  "assets/gifs/w13_does_not_matter_b.gif"
+    },
+    {
+        "week":  "第 13 週 兩性交往篇 2",
+        "weekNum":  13,
+        "word":  "過",
+        "gif":  "assets/gifs/w13_pass_through.gif"
+    },
+    {
+        "week":  "第 13 週 兩性交往篇 2",
+        "weekNum":  13,
+        "word":  "隨便",
+        "gif":  "assets/gifs/w13_whatever.gif"
+    },
+    {
+        "week":  "第 13 週 兩性交往篇 2",
+        "weekNum":  13,
+        "word":  "寂寞_A",
+        "gif":  "assets/gifs/w13_lonesome_a.gif"
+    },
+    {
+        "week":  "第 13 週 兩性交往篇 2",
+        "weekNum":  13,
+        "word":  "寂寞_B",
+        "gif":  "assets/gifs/w13_lonesome_b.gif"
+    },
+    {
+        "week":  "第 13 週 兩性交往篇 2",
+        "weekNum":  13,
+        "word":  "放心",
+        "gif":  "assets/gifs/w13_dont_worry.gif"
+    },
+    {
+        "week":  "第 13 週 兩性交往篇 2",
+        "weekNum":  13,
+        "word":  "希望",
+        "gif":  "assets/gifs/w13_hope.gif"
+    },
+    {
+        "week":  "第 14 週 商場購物",
+        "weekNum":  14,
+        "word":  "電腦",
+        "gif":  "assets/gifs/w14_computer.gif"
+    },
+    {
+        "week":  "第 14 週 商場購物",
+        "weekNum":  14,
+        "word":  "鳳梨（北）",
+        "gif":  "assets/gifs/w14_pineapple_n.gif"
+    },
+    {
+        "week":  "第 14 週 商場購物",
+        "weekNum":  14,
+        "word":  "鳳梨（南）",
+        "gif":  "assets/gifs/w14_pineapple_s.gif"
+    },
+    {
+        "week":  "第 14 週 商場購物",
+        "weekNum":  14,
+        "word":  "錢",
+        "gif":  "assets/gifs/w14_money.gif"
+    },
+    {
+        "week":  "第 14 週 商場購物",
+        "weekNum":  14,
+        "word":  "吃虧",
+        "gif":  "assets/gifs/w14_suffer_losses.gif"
+    },
+    {
+        "week":  "第 14 週 商場購物",
+        "weekNum":  14,
+        "word":  "煮",
+        "gif":  "assets/gifs/w14_boil.gif"
+    },
+    {
+        "week":  "第 14 週 商場購物",
+        "weekNum":  14,
+        "word":  "綠豆",
+        "gif":  "assets/gifs/w14_mung_bean.gif"
+    },
+    {
+        "week":  "第 14 週 商場購物",
+        "weekNum":  14,
+        "word":  "湯_A",
+        "gif":  "assets/gifs/w14_soup_a.gif"
+    },
+    {
+        "week":  "第 14 週 商場購物",
+        "weekNum":  14,
+        "word":  "幫忙（北）",
+        "gif":  "assets/gifs/w14_help_n.gif"
+    },
+    {
+        "week":  "第 14 週 商場購物",
+        "weekNum":  14,
+        "word":  "幫忙（南）",
+        "gif":  "assets/gifs/w14_help_s.gif"
+    },
+    {
+        "week":  "第 14 週 商場購物",
+        "weekNum":  14,
+        "word":  "找到",
+        "gif":  "assets/gifs/w14_found_it.gif"
+    },
+    {
+        "week":  "第 14 週 商場購物",
+        "weekNum":  14,
+        "word":  "筆電",
+        "gif":  "assets/gifs/w14_laptop.gif"
+    },
+    {
+        "week":  "第 14 週 商場購物",
+        "weekNum":  14,
+        "word":  "壞掉",
+        "gif":  "assets/gifs/w14_broken.gif"
+    },
+    {
+        "week":  "第 14 週 商場購物",
+        "weekNum":  14,
+        "word":  "新",
+        "gif":  "assets/gifs/w14_new.gif"
+    },
+    {
+        "week":  "第 14 週 商場購物",
+        "weekNum":  14,
+        "word":  "報告",
+        "gif":  "assets/gifs/w14_report.gif"
+    },
+    {
+        "week":  "第 14 週 商場購物",
+        "weekNum":  14,
+        "word":  "玩",
+        "gif":  "assets/gifs/w14_play.gif"
+    },
+    {
+        "week":  "第 14 週 商場購物",
+        "weekNum":  14,
+        "word":  "各式各樣",
+        "gif":  "assets/gifs/w14_various.gif"
+    },
+    {
+        "week":  "第 14 週 商場購物",
+        "weekNum":  14,
+        "word":  "分期付款",
+        "gif":  "assets/gifs/w14_installment.gif"
+    }
+]

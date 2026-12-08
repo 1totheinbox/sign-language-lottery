@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>手語單字拉霸機</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><span class="mark" aria-hidden="true">✳</span><h1>手語單字拉霸機</h1></header>
+<div class="layout"><section class="board" aria-label="抽題結果">
+<table><thead><tr><th>課程週次</th><th>手語單字</th></tr></thead><tbody></tbody></table></section>
+<aside><p id="status" role="status">正在載入題庫…</p><button id="spin" disabled>開始抽題</button>
+<button id="answers" disabled>關主專用｜看打法</button></aside></div>
+</main>
+<dialog aria-labelledby="heading"><div class="bar"><h2 id="heading">本輪手語打法</h2><form method="dialog"><button>關閉</button></form></div><div id="cards"></div></dialog>
+<script src="app.js" defer></script></html>
